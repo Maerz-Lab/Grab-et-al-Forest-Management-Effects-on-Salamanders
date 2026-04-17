@@ -2,8 +2,6 @@
 ### Created 7/10/2024 by Kirstine Grab
 ### Last modified on 5/2/2025 by Kirstine Grab
 
-### reading in data and loading packages
-setwd("C:/Users/grabk/Downloads/Salamander Population Model Working Group/Stuff for Cloud Cluster")
 
 #packages
 library(lubridate)

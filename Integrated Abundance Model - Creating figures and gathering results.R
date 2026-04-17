@@ -1,6 +1,5 @@
 # This code is for creating graphics from the output of the model for the manuscript
-# Last modified 4/3/2026
-#setwd("C:/Users/grabk/Downloads/Manuscript Things")
+# Last modified 4/3/2026 by Kirstine Grab
 jags.fit <- readRDS("OUT_3_part_Integrated_Model_JAGS3_Hemlock_4classes_2_1.rds")
 #jags.fit <- OUT_3_part_Integrated_Model_JAGS3_Hemlock_4classes_2
 
